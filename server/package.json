@@ -28,7 +28,7 @@
     "@nestjs/config": "^4.0.2",
     "@nestjs/core": "^11.0.1",
     "@nestjs/mapped-types": "*",
-    "@nestjs/platform-express": "^11.0.1",
+    "@nestjs/platform-express": "^11.2.14",
     "@prisma/client": "6.x",
     "ai": "^5.0.95",
     "class-transformer": "^0.5.1",
